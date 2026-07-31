@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Container, Row, Col, Tab, Nav } from "react-bootstrap";
 import { ProjectCard } from "./ProjectCard";
+import projImg11 from "../assets/img/project11.png";
 import projImg1 from "../assets/img/project-img1.png";
 import projImg2 from "../assets/img/project-img2.png";
 import projImg3 from "../assets/img/project-img3.png";
@@ -19,6 +20,13 @@ export const Projects = () => {
   const [selectedImage, setSelectedImage] = useState(null);
 
   const projects = [
+    {
+      title: "The Next Protein Nepal",
+      description:
+        "A modern plant-based protein website featuring products, nutrition information, blogs, FAQs, contact details, and wholesale enquiries.",
+      imgUrl: projImg11,
+      url: "https://www.thenextproteinepal.com/",
+    },
     {
       title: "Tic Tac Toe ",
       description: "Tic Tac Toe Game ",
