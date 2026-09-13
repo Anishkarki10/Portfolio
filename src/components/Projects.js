@@ -3,6 +3,7 @@ import { Container, Row, Col, Tab, Nav } from "react-bootstrap";
 import { ProjectCard } from "./ProjectCard";
 import projImg11 from "../assets/img/project11.png";
 import projImg1 from "../assets/img/project-img1.png";
+import projImg7 from "../assets/img/projectsuppa.png";
 import projImg2 from "../assets/img/project-img2.png";
 import projImg3 from "../assets/img/project-img3.png";
 import projImg4 from "../assets/img/project-img4.png";
@@ -26,6 +27,13 @@ export const Projects = () => {
         "A modern plant-based protein website featuring products, nutrition information, blogs, FAQs, contact details, and wholesale enquiries.",
       imgUrl: projImg11,
       url: "https://www.thenextproteinepal.com/",
+    },
+    {
+      title: "Supa Auto Link ",
+      description:
+        "A modern automotive website showcasing vehicles, services, company information, and customer enquiries with a responsive and user-friendly design.",
+      imgUrl: projImg7,
+      url: "https://www.supaautolink.com.np/",
     },
     {
       title: "Tic Tac Toe ",
