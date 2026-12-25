@@ -16,10 +16,6 @@ const PORT = process.env.PORT || 5001;
 
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 
-// Debug: Check if EMAIL_USER and PASS are loaded
-console.log("Email:", process.env.EMAIL_USER);
-console.log("App Password:", process.env.EMAIL_PASS);
-
 // Setup transporter
 const contactEmail = nodemailer.createTransport({
   service: 'gmail',
